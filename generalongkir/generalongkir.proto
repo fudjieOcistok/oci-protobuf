@@ -1,0 +1,71 @@
+syntax = "proto3";
+
+package generalongkir;
+
+import "google/protobuf/empty.proto";
+
+option go_package = "oci/protobuf/generalongkir";
+
+service GeneralOngkirService {
+  // HEALTHCHECK
+  rpc HealthCheck(google.protobuf.Empty) returns (google.protobuf.Empty);
+  //  auth
+  rpc GetTransactionAddress(GetTransactionAddressPayload) returns (GetTransactionAddressResponse);
+}
+
+message Header {
+  bool is_error = 1;
+  bool is_success = 2;
+  string message = 3;
+  string status_message = 4;
+  int64 status_code = 5;
+}
+
+message GetTransactionAddressPayload {
+  int64 id_so = 1;
+  string email = 2;
+  string nama = 3;
+  string kurir = 4;
+  string service = 5;
+  string telepon = 6;
+  int32 id_region = 7;
+  int32 id_provinsi = 8;
+  int32 id_kabupaten = 9;
+  int32 id_kecamatan = 10;
+  string region = 11;
+  string provinsi = 12;
+  string kota = 13;
+  string kabupaten = 14;
+  string kecamatan = 15;
+  string kode_pos = 16;
+  string alamat = 17;
+  string address_note = 18;
+  string country_id = 19;
+}
+
+message TransactionAddress {
+  int64 id_so = 1;
+  string email = 2;
+  string nama = 3;
+  string kurir = 4;
+  string service = 5;
+  string telepon = 6;
+  int32 id_region = 7;
+  int32 id_provinsi = 8;
+  int32 id_kabupaten = 9;
+  int32 id_kecamatan = 10;
+  string region = 11;
+  string provinsi = 12;
+  string kota = 13;
+  string kabupaten = 14;
+  string kecamatan = 15;
+  string kode_pos = 16;
+  string alamat = 17;
+  string address_note = 18;
+  string country_id = 19;
+}
+
+message GetTransactionAddressResponse {
+  Header header = 1;
+  TransactionAddress body = 2;
+}

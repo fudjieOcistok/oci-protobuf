@@ -1,0 +1,45 @@
+syntax = "proto3";
+
+package payment;
+
+import "google/protobuf/empty.proto";
+
+option go_package = "oci/protobuf/payment";
+
+service PaymentService {
+  // HEALTHCHECK
+  rpc HealthCheck(google.protobuf.Empty) returns (google.protobuf.Empty);
+  //  auth
+  rpc GetTransactionAddress(GetAddressPayload) returns (GetTransactionAddressResponse);
+}
+
+message BaseResponseMessage {
+  string message = 1;
+}
+
+message GetAddressPayload {
+  string email = 1;
+  string id_so = 2;
+  string coutry_id = 3;
+}
+
+message GetTransactionAddressResponse {
+  int64 id_so = 1;
+  string email = 2;
+  string alamat = 3;
+  string kode_pos = 4;
+  string telepon = 5;
+  string kota = 6;
+  string kurir = 7;
+  string service = 8;
+  int32 id_kabupaten = 9;
+  string nama = 10;
+  int32 id_kecamatan = 11;
+  int32 id_provinsi = 12;
+  string provinsi = 13;
+  string kecamatan = 14;
+  string kabupaten = 15;
+  string address_note = 16;
+  int32 id_region = 17;
+  string region = 18;
+}
