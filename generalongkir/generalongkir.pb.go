@@ -98,7 +98,7 @@ func (x *Header) GetStatusCode() int64 {
 	return 0
 }
 
-type GetTransactionAddressPayload struct {
+type GetTransactionAddressRequest struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	IdSo          int64                  `protobuf:"varint,1,opt,name=id_so,json=idSo,proto3" json:"id_so"`
 	Email         string                 `protobuf:"bytes,2,opt,name=email,proto3" json:"email"`
@@ -123,20 +123,20 @@ type GetTransactionAddressPayload struct {
 	sizeCache     protoimpl.SizeCache
 }
 
-func (x *GetTransactionAddressPayload) Reset() {
-	*x = GetTransactionAddressPayload{}
+func (x *GetTransactionAddressRequest) Reset() {
+	*x = GetTransactionAddressRequest{}
 	mi := &file_generalongkir_generalongkir_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
 
-func (x *GetTransactionAddressPayload) String() string {
+func (x *GetTransactionAddressRequest) String() string {
 	return protoimpl.X.MessageStringOf(x)
 }
 
-func (*GetTransactionAddressPayload) ProtoMessage() {}
+func (*GetTransactionAddressRequest) ProtoMessage() {}
 
-func (x *GetTransactionAddressPayload) ProtoReflect() protoreflect.Message {
+func (x *GetTransactionAddressRequest) ProtoReflect() protoreflect.Message {
 	mi := &file_generalongkir_generalongkir_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -148,138 +148,138 @@ func (x *GetTransactionAddressPayload) ProtoReflect() protoreflect.Message {
 	return mi.MessageOf(x)
 }
 
-// Deprecated: Use GetTransactionAddressPayload.ProtoReflect.Descriptor instead.
-func (*GetTransactionAddressPayload) Descriptor() ([]byte, []int) {
+// Deprecated: Use GetTransactionAddressRequest.ProtoReflect.Descriptor instead.
+func (*GetTransactionAddressRequest) Descriptor() ([]byte, []int) {
 	return file_generalongkir_generalongkir_proto_rawDescGZIP(), []int{1}
 }
 
-func (x *GetTransactionAddressPayload) GetIdSo() int64 {
+func (x *GetTransactionAddressRequest) GetIdSo() int64 {
 	if x != nil {
 		return x.IdSo
 	}
 	return 0
 }
 
-func (x *GetTransactionAddressPayload) GetEmail() string {
+func (x *GetTransactionAddressRequest) GetEmail() string {
 	if x != nil {
 		return x.Email
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetNama() string {
+func (x *GetTransactionAddressRequest) GetNama() string {
 	if x != nil {
 		return x.Nama
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetKurir() string {
+func (x *GetTransactionAddressRequest) GetKurir() string {
 	if x != nil {
 		return x.Kurir
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetService() string {
+func (x *GetTransactionAddressRequest) GetService() string {
 	if x != nil {
 		return x.Service
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetTelepon() string {
+func (x *GetTransactionAddressRequest) GetTelepon() string {
 	if x != nil {
 		return x.Telepon
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetIdRegion() int32 {
+func (x *GetTransactionAddressRequest) GetIdRegion() int32 {
 	if x != nil {
 		return x.IdRegion
 	}
 	return 0
 }
 
-func (x *GetTransactionAddressPayload) GetIdProvinsi() int32 {
+func (x *GetTransactionAddressRequest) GetIdProvinsi() int32 {
 	if x != nil {
 		return x.IdProvinsi
 	}
 	return 0
 }
 
-func (x *GetTransactionAddressPayload) GetIdKabupaten() int32 {
+func (x *GetTransactionAddressRequest) GetIdKabupaten() int32 {
 	if x != nil {
 		return x.IdKabupaten
 	}
 	return 0
 }
 
-func (x *GetTransactionAddressPayload) GetIdKecamatan() int32 {
+func (x *GetTransactionAddressRequest) GetIdKecamatan() int32 {
 	if x != nil {
 		return x.IdKecamatan
 	}
 	return 0
 }
 
-func (x *GetTransactionAddressPayload) GetRegion() string {
+func (x *GetTransactionAddressRequest) GetRegion() string {
 	if x != nil {
 		return x.Region
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetProvinsi() string {
+func (x *GetTransactionAddressRequest) GetProvinsi() string {
 	if x != nil {
 		return x.Provinsi
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetKota() string {
+func (x *GetTransactionAddressRequest) GetKota() string {
 	if x != nil {
 		return x.Kota
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetKabupaten() string {
+func (x *GetTransactionAddressRequest) GetKabupaten() string {
 	if x != nil {
 		return x.Kabupaten
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetKecamatan() string {
+func (x *GetTransactionAddressRequest) GetKecamatan() string {
 	if x != nil {
 		return x.Kecamatan
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetKodePos() string {
+func (x *GetTransactionAddressRequest) GetKodePos() string {
 	if x != nil {
 		return x.KodePos
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetAlamat() string {
+func (x *GetTransactionAddressRequest) GetAlamat() string {
 	if x != nil {
 		return x.Alamat
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetAddressNote() string {
+func (x *GetTransactionAddressRequest) GetAddressNote() string {
 	if x != nil {
 		return x.AddressNote
 	}
 	return ""
 }
 
-func (x *GetTransactionAddressPayload) GetCountryId() string {
+func (x *GetTransactionAddressRequest) GetCountryId() string {
 	if x != nil {
 		return x.CountryId
 	}
@@ -539,7 +539,7 @@ const file_generalongkir_generalongkir_proto_rawDesc = "" +
 	"\x0estatus_message\x18\x04 \x01(\tR\rstatusMessage\x12\x1f\n" +
 	"\vstatus_code\x18\x05 \x01(\x03R\n" +
 	"statusCode\"\xa4\x04\n" +
-	"\x1cGetTransactionAddressPayload\x12\x13\n" +
+	"\x1cGetTransactionAddressRequest\x12\x13\n" +
 	"\x05id_so\x18\x01 \x01(\x03R\x04idSo\x12\x14\n" +
 	"\x05email\x18\x02 \x01(\tR\x05email\x12\x12\n" +
 	"\x04nama\x18\x03 \x01(\tR\x04nama\x12\x14\n" +
@@ -590,7 +590,7 @@ const file_generalongkir_generalongkir_proto_rawDesc = "" +
 	"\x04body\x18\x02 \x01(\v2!.generalongkir.TransactionAddressR\x04body2\xc9\x01\n" +
 	"\x14GeneralOngkirService\x12=\n" +
 	"\vHealthCheck\x12\x16.google.protobuf.Empty\x1a\x16.google.protobuf.Empty\x12r\n" +
-	"\x15GetTransactionAddress\x12+.generalongkir.GetTransactionAddressPayload\x1a,.generalongkir.GetTransactionAddressResponseB\x97\x01\n" +
+	"\x15GetTransactionAddress\x12+.generalongkir.GetTransactionAddressRequest\x1a,.generalongkir.GetTransactionAddressResponseB\x97\x01\n" +
 	"\x11com.generalongkirB\x12GeneralongkirProtoP\x01Z\x1aoci/protobuf/generalongkir\xa2\x02\x03GXX\xaa\x02\rGeneralongkir\xca\x02\rGeneralongkir\xe2\x02\x19Generalongkir\\GPBMetadata\xea\x02\rGeneralongkirb\x06proto3"
 
 var (
@@ -608,7 +608,7 @@ func file_generalongkir_generalongkir_proto_rawDescGZIP() []byte {
 var file_generalongkir_generalongkir_proto_msgTypes = make([]protoimpl.MessageInfo, 4)
 var file_generalongkir_generalongkir_proto_goTypes = []any{
 	(*Header)(nil),                        // 0: generalongkir.Header
-	(*GetTransactionAddressPayload)(nil),  // 1: generalongkir.GetTransactionAddressPayload
+	(*GetTransactionAddressRequest)(nil),  // 1: generalongkir.GetTransactionAddressRequest
 	(*TransactionAddress)(nil),            // 2: generalongkir.TransactionAddress
 	(*GetTransactionAddressResponse)(nil), // 3: generalongkir.GetTransactionAddressResponse
 	(*emptypb.Empty)(nil),                 // 4: google.protobuf.Empty
@@ -617,7 +617,7 @@ var file_generalongkir_generalongkir_proto_depIdxs = []int32{
 	0, // 0: generalongkir.GetTransactionAddressResponse.header:type_name -> generalongkir.Header
 	2, // 1: generalongkir.GetTransactionAddressResponse.body:type_name -> generalongkir.TransactionAddress
 	4, // 2: generalongkir.GeneralOngkirService.HealthCheck:input_type -> google.protobuf.Empty
-	1, // 3: generalongkir.GeneralOngkirService.GetTransactionAddress:input_type -> generalongkir.GetTransactionAddressPayload
+	1, // 3: generalongkir.GeneralOngkirService.GetTransactionAddress:input_type -> generalongkir.GetTransactionAddressRequest
 	4, // 4: generalongkir.GeneralOngkirService.HealthCheck:output_type -> google.protobuf.Empty
 	3, // 5: generalongkir.GeneralOngkirService.GetTransactionAddress:output_type -> generalongkir.GetTransactionAddressResponse
 	4, // [4:6] is the sub-list for method output_type
