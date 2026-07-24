@@ -31,7 +31,7 @@ type GeneralOngkirServiceClient interface {
 	// HEALTHCHECK
 	HealthCheck(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// auth
-	GetTransactionAddress(ctx context.Context, in *GetTransactionAddressPayload, opts ...grpc.CallOption) (*GetTransactionAddressResponse, error)
+	GetTransactionAddress(ctx context.Context, in *GetTransactionAddressRequest, opts ...grpc.CallOption) (*GetTransactionAddressResponse, error)
 }
 
 type generalOngkirServiceClient struct {
@@ -51,7 +51,7 @@ func (c *generalOngkirServiceClient) HealthCheck(ctx context.Context, in *emptyp
 	return out, nil
 }
 
-func (c *generalOngkirServiceClient) GetTransactionAddress(ctx context.Context, in *GetTransactionAddressPayload, opts ...grpc.CallOption) (*GetTransactionAddressResponse, error) {
+func (c *generalOngkirServiceClient) GetTransactionAddress(ctx context.Context, in *GetTransactionAddressRequest, opts ...grpc.CallOption) (*GetTransactionAddressResponse, error) {
 	out := new(GetTransactionAddressResponse)
 	err := c.cc.Invoke(ctx, GeneralOngkirService_GetTransactionAddress_FullMethodName, in, out, opts...)
 	if err != nil {
@@ -67,7 +67,7 @@ type GeneralOngkirServiceServer interface {
 	// HEALTHCHECK
 	HealthCheck(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
 	// auth
-	GetTransactionAddress(context.Context, *GetTransactionAddressPayload) (*GetTransactionAddressResponse, error)
+	GetTransactionAddress(context.Context, *GetTransactionAddressRequest) (*GetTransactionAddressResponse, error)
 }
 
 // UnimplementedGeneralOngkirServiceServer should be embedded to have forward compatible implementations.
@@ -77,7 +77,7 @@ type UnimplementedGeneralOngkirServiceServer struct {
 func (UnimplementedGeneralOngkirServiceServer) HealthCheck(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method HealthCheck not implemented")
 }
-func (UnimplementedGeneralOngkirServiceServer) GetTransactionAddress(context.Context, *GetTransactionAddressPayload) (*GetTransactionAddressResponse, error) {
+func (UnimplementedGeneralOngkirServiceServer) GetTransactionAddress(context.Context, *GetTransactionAddressRequest) (*GetTransactionAddressResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTransactionAddress not implemented")
 }
 
@@ -111,7 +111,7 @@ func _GeneralOngkirService_HealthCheck_Handler(srv interface{}, ctx context.Cont
 }
 
 func _GeneralOngkirService_GetTransactionAddress_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetTransactionAddressPayload)
+	in := new(GetTransactionAddressRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -123,7 +123,7 @@ func _GeneralOngkirService_GetTransactionAddress_Handler(srv interface{}, ctx co
 		FullMethod: GeneralOngkirService_GetTransactionAddress_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(GeneralOngkirServiceServer).GetTransactionAddress(ctx, req.(*GetTransactionAddressPayload))
+		return srv.(GeneralOngkirServiceServer).GetTransactionAddress(ctx, req.(*GetTransactionAddressRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

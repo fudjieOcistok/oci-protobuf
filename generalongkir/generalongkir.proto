@@ -10,9 +10,8 @@ service GeneralOngkirService {
   // HEALTHCHECK
   rpc HealthCheck(google.protobuf.Empty) returns (google.protobuf.Empty);
   //  auth
-  rpc GetTransactionAddress(GetTransactionAddressPayload) returns (GetTransactionAddressResponse);
+  rpc GetTransactionAddress(GetTransactionAddressRequest) returns (GetTransactionAddressResponse);
 }
-
 message Header {
   bool is_error = 1;
   bool is_success = 2;
@@ -21,7 +20,7 @@ message Header {
   int64 status_code = 5;
 }
 
-message GetTransactionAddressPayload {
+message GetTransactionAddressRequest {
   int64 id_so = 1;
   string email = 2;
   string nama = 3;
