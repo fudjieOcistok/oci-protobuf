@@ -1,4 +1,4 @@
-module oci/protobuf
+module github.com/fudjieOcistok/oci-protobuf
 
 go 1.25.0
 
